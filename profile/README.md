@@ -8,6 +8,10 @@
 [![Email](https://img.shields.io/badge/Email-smmbazarpanel%40gmail.com-0b1e4b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smmbazarpanel@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-01309201310-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801309201310)
 [![Facebook](https://img.shields.io/badge/Facebook-SMMBAZAR-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Smmbazarpanel)
+[![Telegram](https://img.shields.io/badge/Telegram-Smmbazarpanel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Smmbazarpanel)
+[![YouTube](https://img.shields.io/badge/YouTube-%40smmbazar-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@smmbazar)
+[![Instagram](https://img.shields.io/badge/Instagram-%40smmbazar-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/smmbazar)
+[![TikTok](https://img.shields.io/badge/TikTok-%40smmbazar-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@smmbazar)
 ![Location](https://img.shields.io/badge/Bangladesh-🇧🇩-0ea5e9?style=for-the-badge)
 
 </div>
@@ -42,6 +46,10 @@
 - ✉️ Email: smmbazarpanel@gmail.com
 - 💬 WhatsApp: [01309201310](https://wa.me/8801309201310)
 - 📘 Facebook Page: [facebook.com/Smmbazarpanel](https://www.facebook.com/Smmbazarpanel)
+- ✈️ Telegram: [t.me/Smmbazarpanel](https://t.me/Smmbazarpanel)
+- ▶️ YouTube: [youtube.com/@smmbazar](https://youtube.com/@smmbazar)
+- 📸 Instagram: [instagram.com/smmbazar](https://www.instagram.com/smmbazar)
+- 🎵 TikTok: [tiktok.com/@smmbazar](https://www.tiktok.com/@smmbazar)
 - 👤 Founder: [MD SAIDUL ISLAM](https://github.com/mohammadsaidulislam)
 - 📍 Bangladesh
 
