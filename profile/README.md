@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.png" alt="SMMBAZAR" width="100%"></p>
+
 <div align="center">
 
 # SMMBAZAR
