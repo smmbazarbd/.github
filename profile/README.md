@@ -6,6 +6,8 @@
 
 [![Website](https://img.shields.io/badge/Website-smmbazar.com-2563eb?style=for-the-badge)](https://smmbazar.com)
 [![Email](https://img.shields.io/badge/Email-smmbazarpanel%40gmail.com-0b1e4b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smmbazarpanel@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-01309201310-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801309201310)
+[![Facebook](https://img.shields.io/badge/Facebook-SMMBAZAR-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Smmbazarpanel)
 ![Location](https://img.shields.io/badge/Bangladesh-🇧🇩-0ea5e9?style=for-the-badge)
 
 </div>
@@ -38,6 +40,8 @@
 
 - 🌐 Website: [smmbazar.com](https://smmbazar.com)
 - ✉️ Email: smmbazarpanel@gmail.com
+- 💬 WhatsApp: [01309201310](https://wa.me/8801309201310)
+- 📘 Facebook Page: [facebook.com/Smmbazarpanel](https://www.facebook.com/Smmbazarpanel)
 - 👤 Founder: [MD SAIDUL ISLAM](https://github.com/mohammadsaidulislam)
 - 📍 Bangladesh
 
